@@ -233,10 +233,6 @@
         "collageVideo": "assets/memories/moment-video.mp4",
         "songs": [
             {
-                "title": "Como Te Veo · Darho",
-                "url": "https://www.youtube.com/watch?v=LoQ9jaKu12I"
-            },
-            {
                 "title": "Cuando Te Enamoras · Orquesta Candela",
                 "url": "https://www.youtube.com/watch?v=4NUiK3O4SLI"
             }
@@ -458,6 +454,7 @@
       }
     }catch{}
     if(!embedded&&state.boxSceneVersion!==2){state.days.forEach((day,index)=>{day.boxLayers=index===4?4:3});state.boxSceneVersion=2;try{localStorage.setItem(storageKey,JSON.stringify(state))}catch{}}
+    if(!embedded&&state.songSceneVersion!==1){state.days[1].songs=[{title:'Cuando Te Enamoras · Orquesta Candela',url:'https://www.youtube.com/watch?v=4NUiK3O4SLI'}];state.songSceneVersion=1;try{localStorage.setItem(storageKey,JSON.stringify(state))}catch{}}
     let preview=false,selectedDay=1,opened=0,openedLayer=0,openingToken=0,musicOn=false,audioCtx=null,musicTimer=null;
     const $=id=>document.getElementById(id);$('editBtn').classList.toggle('hidden',!authorMode);$('previewBtn').classList.toggle('hidden',!authorMode);
     function save(){try{localStorage.setItem(storageKey,JSON.stringify(state))}catch{toast('El navegador no pudo guardar todas las fotos; descarga el calendario para conservarlas')}render()}
@@ -517,7 +514,7 @@
       });
       visuals.append(gallery);
       if(Array.isArray(d.songs)&&d.songs.length){
-        const songs=document.createElement('div');songs.className='memory-songs';const title=document.createElement('b');title.textContent='Dos canciones para nuestra historia';songs.append(title);
+        const songs=document.createElement('div');songs.className='memory-songs';const title=document.createElement('b');title.textContent='Nuestra canción';songs.append(title);
         d.songs.forEach(song=>{if(!/^https:\/\/(www\.)?youtube\.com\/watch\?v=[A-Za-z0-9_-]{11}$/.test(song.url))return;const link=document.createElement('a');link.href=song.url;link.target='_blank';link.rel='noopener noreferrer';link.textContent='\u266b '+song.title;songs.append(link)});
         visuals.append(songs);
       }
