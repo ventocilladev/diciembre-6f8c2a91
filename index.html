@@ -96,9 +96,10 @@
     /* Galería de recuerdos: pantalla completa y fotos explorables */
     .overlay.memory-mode{background:radial-gradient(circle at 50% 20%,#5f154aeb,#081d2bf4 72%);padding:10px}.overlay.memory-mode .modal{width:min(1320px,100%);max-height:95dvh;padding:24px clamp(14px,2.6vw,38px) 30px;background:linear-gradient(145deg,#173c43,#381d4d 55%,#102d35);color:#fff;border:2px solid #f4bd75;box-shadow:0 0 0 6px #ffffff15,0 0 65px #ed699862}.overlay.memory-mode .modal:before{border-color:#ffcf7d80}.overlay.memory-mode #giftContent{position:relative;z-index:1}.overlay.memory-mode #giftContent h2{color:#fff8e7;font-size:clamp(2.2rem,4.4vw,4.8rem);text-shadow:0 4px 25px #ff8ca978}.overlay.memory-mode .modal-tag{color:#ffe7a9}.overlay.memory-mode .modal-icon{filter:drop-shadow(0 0 12px #ff92ba)}
     .memory-gallery{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));grid-auto-rows:clamp(105px,16vh,170px);gap:10px;margin:20px 0 25px;grid-auto-flow:dense}.memory-tile{grid-column:span 1;position:relative;display:block;border:4px solid #fff9e8;border-bottom-width:11px;border-radius:4px;overflow:hidden;padding:0;background:#a43063;box-shadow:0 13px 21px #070b1b99,0 0 0 1px #ffc88555;transform:rotate(var(--tilt));transition:transform .35s ease,box-shadow .35s ease;cursor:zoom-in}.memory-tile:nth-child(4n+1),.memory-tile:nth-child(4n+4){grid-column:span 2}.memory-tile:hover,.memory-tile:focus-visible{transform:translateY(-6px) rotate(0) scale(1.02);z-index:2;box-shadow:0 18px 30px #050813cc,0 0 20px #ffca80aa}.memory-tile img{display:block;width:100%;height:100%;object-fit:cover;object-position:var(--focus,center);transition:transform .6s ease}.memory-tile:hover img{transform:scale(1.09)}.memory-tile:after{content:'✦';position:absolute;right:7px;top:2px;color:#ffe49d;font-size:1.3rem;text-shadow:0 0 10px #a01a69}
+    .memory-video-tile{grid-column:span 3;grid-row:span 2;position:relative;min-width:0;border:5px solid #ffebbe;border-radius:12px;overflow:hidden;background:linear-gradient(135deg,#702d70,#1b6370);box-shadow:0 16px 30px #070b1b99,0 0 22px #ff89ad66}.memory-video-tile video{display:block;width:100%;height:100%;min-height:220px;object-fit:contain;background:#150f24}.memory-video-tile span{position:absolute;top:10px;left:10px;border-radius:999px;padding:6px 12px;background:#2b173bd9;color:#fff7e6;font-weight:800;font-size:.8rem;pointer-events:none}
     .memory-songs{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:18px 0;padding:16px;border:1px solid #ffd48983;border-radius:18px;background:#fff8e812}.memory-songs b{width:100%;color:#ffedbc}.memory-songs a{display:inline-flex;align-items:center;gap:8px;border-radius:999px;background:linear-gradient(110deg,#f9d270,#f27a9b);color:#4c1939;font-weight:800;padding:9px 14px;text-decoration:none;box-shadow:0 5px 14px #160c2e55}.memory-songs a:hover,.memory-songs a:focus-visible{filter:brightness(1.13);transform:translateY(-2px)}.memory-mode .draft-note{background:#fff3de;border-color:#ffcc87}.memory-mode .author-cue{color:#ffe4bb}
     .photo-lightbox{position:fixed;inset:0;z-index:80;display:grid;grid-template-columns:65px minmax(0,1fr) 65px;place-items:center;background:#061219f5;padding:22px;backdrop-filter:blur(15px)}.photo-lightbox img{max-width:100%;max-height:88dvh;object-fit:contain;border:7px solid #fff8e6;box-shadow:0 0 0 2px #f3be77,0 24px 55px #000b;animation:cardRise .4s both}.photo-close,.photo-arrow{border:0;border-radius:50%;background:#fff0cb;color:#6b2448;cursor:pointer;box-shadow:0 6px 19px #0007}.photo-close{position:absolute;right:20px;top:20px;width:44px;height:44px;font-size:1.8rem}.photo-arrow{width:50px;height:50px;font-size:2.5rem;line-height:1}.photo-count{position:absolute;bottom:16px;color:#fff0cd;font-weight:800;letter-spacing:.16em}
-    @media(max-width:620px){.gift-visual:before{font-size:17px}.gift-visual:after{font-size:19px}.gift-bow:before,.gift-bow:after{width:24px;height:18px;border-width:5px}.gift-bow:before{right:27px}.gift-bow:after{left:27px}.overlay.memory-mode{padding:5px}.overlay.memory-mode .modal{max-height:96dvh;padding:18px 12px 25px}.memory-gallery{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:125px;gap:7px}.memory-tile:nth-child(n){grid-column:span 1}.memory-tile:nth-child(1),.memory-tile:nth-child(4),.memory-tile:nth-child(8),.memory-tile:nth-child(12){grid-column:span 2}.memory-songs a{width:100%;justify-content:center}.photo-lightbox{grid-template-columns:40px minmax(0,1fr) 40px;padding:8px}.photo-lightbox img{border-width:4px}.photo-arrow{width:36px;height:36px;font-size:2rem}.photo-close{top:11px;right:11px}}
+    @media(max-width:620px){.gift-visual:before{font-size:17px}.gift-visual:after{font-size:19px}.gift-bow:before,.gift-bow:after{width:24px;height:18px;border-width:5px}.gift-bow:before{right:27px}.gift-bow:after{left:27px}.overlay.memory-mode{padding:5px}.overlay.memory-mode .modal{max-height:96dvh;padding:18px 12px 25px}.memory-gallery{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:125px;gap:7px}.memory-tile:nth-child(n){grid-column:span 1}.memory-tile:nth-child(1),.memory-tile:nth-child(4),.memory-tile:nth-child(8),.memory-tile:nth-child(12){grid-column:span 2}.memory-video-tile{grid-column:span 2;grid-row:span 3}.memory-video-tile video{min-height:0}.memory-songs a{width:100%;justify-content:center}.photo-lightbox{grid-template-columns:40px minmax(0,1fr) 40px;padding:8px}.photo-lightbox img{border-width:4px}.photo-arrow{width:36px;height:36px;font-size:2rem}.photo-close{top:11px;right:11px}}
     @media(prefers-reduced-motion:reduce){.gift-bow,.gift-visual:before,.gift-visual:after,.gift-door:hover .tazo,.firework-ring,.modal-icon{animation:none!important}.memory-tile,.memory-tile img{transition:none}}
     .collage-editor{margin:21px 0;padding:16px;border:1px solid #d8a86d;border-radius:17px;background:#fff0dc}.collage-editor h3{margin:0 0 5px;color:#71344b}.collage-editor p{font-size:.84rem;color:#78584c;margin:0 0 13px}.collage-editor-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}.collage-editor-grid button{position:relative;padding:0;border:3px solid #fff7e9;border-radius:8px;overflow:hidden;height:85px;background:#d8839c;cursor:pointer}.collage-editor-grid img{width:100%;height:100%;object-fit:cover}.collage-editor-grid button span{position:absolute;right:4px;top:4px;background:#772844;color:#fff;border-radius:50%;width:22px;height:22px;display:grid;place-items:center;font-weight:800}.collage-editor-grid button:focus-visible{outline:3px solid #f2ab53}
     /* Un muro de recuerdos entre la portada y las sorpresas */
@@ -107,6 +108,7 @@
     .keepsake-head{text-align:center;margin:0 auto 34px;max-width:750px}.keepsake-head .eyebrow{color:#ffdf9b}.keepsake-head h2{font-family:'Playfair Display',Georgia,serif;font-size:clamp(2.2rem,4.5vw,4.2rem);line-height:1.08;font-weight:400;margin:12px 0}.keepsake-head p{color:#ffe8de;margin:0;font-size:.98rem}
     .keepsake-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));grid-auto-rows:220px;gap:18px;padding:16px 14px 20px}.keepsake-card{--angle:-2deg;--rise:0px;--frame:#fff2dc;grid-column:span 3;position:relative;display:block;box-sizing:border-box;min-width:0;height:100%;padding:9px 9px 33px;border:0;border-radius:5px;background:var(--frame);box-shadow:0 15px 23px #07182788,0 0 0 2px #ffd99566;cursor:zoom-in;transform:rotate(var(--angle)) translateY(var(--rise));animation:keepsakeFloat 5s ease-in-out infinite alternate;animation-delay:var(--delay,0s);transition:box-shadow .3s,filter .3s}.keepsake-card:nth-child(2){--angle:2deg;--rise:8px;--frame:#ffe5d5;--delay:-1.2s}.keepsake-card:nth-child(3){--angle:-1deg;--rise:-8px;--frame:#fff0bc;--delay:-2s}.keepsake-card:nth-child(4){--angle:2.2deg;--rise:5px;--frame:#e8fff1;--delay:-.8s}.keepsake-card:nth-child(5){--angle:-2.4deg;--rise:-4px;--frame:#f7e6ff;--delay:-3s}.keepsake-card:nth-child(6){grid-column:span 6;--angle:1deg;--rise:6px;--frame:#dce9ff;--delay:-1.8s}.keepsake-card:nth-child(7){--angle:-1.8deg;--rise:-5px;--frame:#ffe7ec;--delay:-2.6s}.keepsake-card img{display:block;width:100%;height:100%;object-fit:cover;object-position:center;background:#f7d7d7;border-radius:2px}.keepsake-card:nth-child(1) img,.keepsake-card:nth-child(5) img{object-fit:contain;background:#d7b1c3}.keepsake-card:nth-child(6) img{object-position:center 45%}.keepsake-card:after{content:'♥';position:absolute;right:10px;bottom:4px;color:#b94266;font-size:1.15rem}.keepsake-card:hover,.keepsake-card:focus-visible{z-index:2;animation-play-state:paused;filter:brightness(1.07);box-shadow:0 24px 35px #071827bb,0 0 25px #ffe499bb;outline:3px solid #ffe49c;outline-offset:4px}.keepsake-card:active{filter:brightness(.96)}@keyframes keepsakeFloat{to{transform:rotate(calc(0deg - var(--angle))) translateY(calc(var(--rise) - 8px))}}
     @media(max-width:800px){.keepsake-grid{grid-auto-rows:180px;gap:12px}.keepsake-card{padding:7px 7px 25px}}@media(max-width:620px){.keepsake-section{padding:53px 0 60px}.keepsake-grid{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:150px;gap:13px;padding:14px 8px 17px}.keepsake-card:nth-child(n){grid-column:span 1}.keepsake-card:nth-child(7){grid-column:span 2}.keepsake-card:nth-child(6) img{object-position:center}}
+    .keepsake-card:nth-child(8){--angle:1.7deg;--rise:4px;--frame:#ffe4e9;--delay:-1.3s}.keepsake-card:nth-child(9){--angle:-1.4deg;--rise:-5px;--frame:#fff1d3;--delay:-2.4s}.keepsake-card:nth-child(10){--angle:1deg;--rise:6px;--frame:#e4fff6;--delay:-.9s}.keepsake-card:nth-child(11){--angle:-2deg;--rise:-3px;--frame:#e9e4ff;--delay:-2.8s}.keepsake-card:nth-child(8) img,.keepsake-card:nth-child(9) img,.keepsake-card:nth-child(11) img{object-fit:contain;background:#e7bbc9}.keepsake-sticker{position:absolute;z-index:1;width:clamp(65px,8vw,110px);border:5px solid #fff4db;border-radius:12px;box-shadow:0 12px 24px #08162399;pointer-events:none;animation:iconFloat 3.4s ease-in-out infinite}.keepsake-sticker.kiss{top:45px;left:5%;transform:rotate(-13deg)}.keepsake-sticker.spidey{top:54px;right:6%;width:clamp(55px,6vw,82px);transform:rotate(10deg);animation-delay:-1.4s}@media(max-width:620px){.keepsake-sticker{display:none}}
     @media(prefers-reduced-motion:reduce){.keepsake-card,.keepsake-section:before,.keepsake-section:after{animation:none!important}}
   </style>
 </head>
@@ -118,14 +120,18 @@
     <div class="landscape" aria-hidden="true"><div class="hill back"></div><div class="pine one"></div><div class="pine two"></div><div class="pine three"></div><div class="pine four"></div><div class="house"><span class="window left"></span><span class="window right"></span></div><div class="hill"></div><div class="hill front"></div></div>
   </section>
   <section class="intro"><div class="wrap"><div class="eyebrow">Para ti, mi vida Harumy</div><h2>Mi vida, cada sobre es otra forma de decirte que te amo.</h2><p>Todo está hecho con cariño, de tu esposhito para ti.</p><div class="ribbon">✦ ✦ ✦</div></div></section>
-  <section class="keepsake-section" id="recuerdos" aria-labelledby="keepsakeTitle"><div class="wrap"><div class="keepsake-head"><div class="eyebrow">Nuestro pequeño museo</div><h2 id="keepsakeTitle">Pedacitos de nuestra historia</h2><p>Fotos, dibujos y momentos para mirar de cerca. Toca cualquier recuerdo para abrirlo.</p></div><div class="keepsake-grid" aria-label="Siete recuerdos especiales">
-    <button class="keepsake-card" type="button" aria-label="Abrir recuerdo 1 de 7"><img src="assets/keepsakes/christmas-childhood.png" alt="Niña pequeña junto a un árbol de Navidad" loading="lazy"></button>
-    <button class="keepsake-card" type="button" aria-label="Abrir recuerdo 2 de 7"><img src="assets/keepsakes/winter-childhood.png" alt="Niña con gorro sentada" loading="lazy"></button>
-    <button class="keepsake-card" type="button" aria-label="Abrir recuerdo 3 de 7"><img src="assets/keepsakes/love-duck.png" alt="Dibujo de un pato blanco rodeado de corazones" loading="lazy"></button>
-    <button class="keepsake-card" type="button" aria-label="Abrir recuerdo 4 de 7"><img src="assets/keepsakes/childhood-hug.png" alt="Fotografía antigua de dos niños abrazados" loading="lazy"></button>
-    <button class="keepsake-card" type="button" aria-label="Abrir recuerdo 5 de 7"><img src="assets/keepsakes/small-memory.png" alt="Pequeña fotografía junto a un zapato" loading="lazy"></button>
-    <button class="keepsake-card" type="button" aria-label="Abrir recuerdo 6 de 7"><img src="assets/keepsakes/roblox-memory.png" alt="Captura de dos avatares en Roblox" loading="lazy"></button>
-    <button class="keepsake-card" type="button" aria-label="Abrir recuerdo 7 de 7"><img src="assets/keepsakes/portrait-memory.png" alt="Retrato de una persona con mascarilla" loading="lazy"></button>
+  <section class="keepsake-section" id="recuerdos" aria-labelledby="keepsakeTitle"><div class="wrap"><div class="keepsake-head"><div class="eyebrow">Nuestro pequeño museo</div><h2 id="keepsakeTitle">Pedacitos de nuestra historia</h2><p>Fotos, dibujos y momentos para mirar de cerca. Toca cualquier recuerdo para abrirlo.</p></div><img class="keepsake-sticker kiss" src="assets/memories/moment-22.jpg" alt="" aria-hidden="true" loading="lazy"><img class="keepsake-sticker spidey" src="assets/memories/moment-24.jpg" alt="" aria-hidden="true" loading="lazy"><div class="keepsake-grid" aria-label="Once recuerdos especiales">
+    <button class="keepsake-card" type="button" aria-label="Abrir recuerdo 1 de 11"><img src="assets/keepsakes/christmas-childhood.png" alt="Niña pequeña junto a un árbol de Navidad" loading="lazy"></button>
+    <button class="keepsake-card" type="button" aria-label="Abrir recuerdo 2 de 11"><img src="assets/keepsakes/winter-childhood.png" alt="Niña con gorro sentada" loading="lazy"></button>
+    <button class="keepsake-card" type="button" aria-label="Abrir recuerdo 3 de 11"><img src="assets/keepsakes/love-duck.png" alt="Dibujo de un pato blanco rodeado de corazones" loading="lazy"></button>
+    <button class="keepsake-card" type="button" aria-label="Abrir recuerdo 4 de 11"><img src="assets/keepsakes/childhood-hug.png" alt="Fotografía antigua de dos niños abrazados" loading="lazy"></button>
+    <button class="keepsake-card" type="button" aria-label="Abrir recuerdo 5 de 11"><img src="assets/keepsakes/small-memory.png" alt="Pequeña fotografía junto a un zapato" loading="lazy"></button>
+    <button class="keepsake-card" type="button" aria-label="Abrir recuerdo 6 de 11"><img src="assets/keepsakes/roblox-memory.png" alt="Captura de dos avatares en Roblox" loading="lazy"></button>
+    <button class="keepsake-card" type="button" aria-label="Abrir recuerdo 7 de 11"><img src="assets/keepsakes/portrait-memory.png" alt="Retrato de una persona con mascarilla" loading="lazy"></button>
+    <button class="keepsake-card" type="button" aria-label="Abrir recuerdo 8 de 11"><img src="assets/memories/moment-21.jpg" alt="Collage hecho para celebrar ocho meses" loading="lazy"></button>
+    <button class="keepsake-card" type="button" aria-label="Abrir recuerdo 9 de 11"><img src="assets/memories/moment-23.jpg" alt="Collage hecho para celebrar siete meses" loading="lazy"></button>
+    <button class="keepsake-card" type="button" aria-label="Abrir recuerdo 10 de 11"><img src="assets/memories/moment-19.jpg" alt="Un postre y una bebida en Dulce Ruth" loading="lazy"></button>
+    <button class="keepsake-card" type="button" aria-label="Abrir recuerdo 11 de 11"><img src="assets/memories/moment-20.jpg" alt="Dos manos tomadas durante una salida" loading="lazy"></button>
   </div></div></section>
   <main class="calendar-section" id="calendario"><div class="wrap"><div class="calendar-head"><div><div class="eyebrow" style="color:#a53d40">Abre un sobre al día</div><h2>Tu calendario de Adviento</h2><p>Del 1 al 25 de diciembre. Cada puerta guarda algo para ti.</p></div><div class="legend" id="legend">🔒 Se abre cuando llegue su día</div></div><div class="calendar-grid" id="calendarGrid" aria-label="Calendario de 25 días"></div></div></main>
   <section class="promise"><div class="wrap promise-inner"><div><div class="eyebrow">Nuestra pequeña tradición</div><h2>Lo mejor de regalarte algo es imaginar tu cara al abrirlo.</h2><p>No se trata de gastar mucho. Se trata de encontrar motivos nuevos para decirte que me haces feliz.</p></div><div class="promise-list"><div class="promise-item"><div class="emoji">💌</div><div><b>Palabras que se quedan</b><span>Notas, cartas y razones que merecías escuchar.</span></div></div><div class="promise-item"><div class="emoji">🍓</div><div><b>Antojos elegidos por ti</b><span>Porque tu sabor favorito siempre es el correcto.</span></div></div><div class="promise-item"><div class="emoji">✨</div><div><b>Tiempo para nosotros</b><span>Pequeños planes y momentos que todavía nos esperan.</span></div></div></div></div></section>
@@ -179,8 +185,32 @@
             "assets/memories/moment-09.png",
             "assets/memories/moment-10.png",
             "assets/memories/moment-11.png",
-            "assets/memories/moment-12.png"
+            "assets/memories/moment-12.png",
+            "assets/memories/moment-13.png",
+            "assets/memories/moment-14.png",
+            "assets/memories/moment-15.png",
+            "assets/memories/moment-16.png",
+            "assets/memories/moment-17.png",
+            "assets/memories/moment-18.png",
+            "assets/keepsakes/christmas-childhood.png",
+            "assets/keepsakes/winter-childhood.png",
+            "assets/keepsakes/love-duck.png",
+            "assets/keepsakes/childhood-hug.png",
+            "assets/keepsakes/small-memory.png",
+            "assets/keepsakes/roblox-memory.png",
+            "assets/keepsakes/portrait-memory.png",
+            "assets/memories/moment-19.jpg",
+            "assets/memories/moment-20.jpg",
+            "assets/memories/moment-21.jpg",
+            "assets/memories/moment-22.jpg",
+            "assets/memories/moment-23.jpg",
+            "assets/memories/moment-24.jpg",
+            "assets/memories/moment-25.jpg",
+            "assets/memories/moment-26.jpg",
+            "assets/memories/moment-27.jpg",
+            "assets/memories/moment-28.jpg"
         ],
+        "collageVideo": "assets/memories/moment-video.mp4",
         "songs": [
             {
                 "title": "Como Te Veo · Darho",
@@ -272,7 +302,9 @@
         "icon": "📷",
         "kind": "Recuerdo impreso",
         "body": "Vale por una foto impresa de nosotros. Elige una que te guste y yo la convertiré en un recuerdo que puedas tener cerca.",
-        "question": "¿Qué foto nuestra te gustaría imprimir?"
+        "question": "¿Qué foto nuestra te gustaría imprimir?",
+        "photo": "assets/memories/moment-20.jpg",
+        "caption": "Un recuerdo de nuestras manos; tú puedes elegir otra foto para imprimir"
     },
     {
         "title": "La carta de mi corazón",
@@ -325,8 +357,8 @@
         "kind": "Una cita juntos",
         "body": "Vale por una cita para comer un club sándwich juntos en Dulce Ruth. Elegimos un día que nos venga bien y confirmamos el menú del local antes de ir.",
         "question": "¿Qué día te gustaría nuestra cita?",
-        "photo": "assets/club-sandwich.png",
-        "caption": "Ilustración; el plato real puede variar"
+        "photo": "assets/memories/moment-19.jpg",
+        "caption": "Una foto de Dulce Ruth; nuestra cita será para el club sándwich"
     },
     {
         "title": "Porque me amas",
@@ -423,12 +455,20 @@
     }catch{}
     if(!embedded&&Array.isArray(state.days)){
       const photoUpgrades=[
-        [2,'assets/keepsakes/christmas-childhood.png','Un recuerdo de infancia para acompañar tus palabras'],
-        [17,'assets/keepsakes/love-duck.png','El dibujo de corazones que guardamos']
+        [2,'assets/carta-navidad.png','assets/keepsakes/christmas-childhood.png','Un recuerdo de infancia para acompañar tus palabras'],
+        [10,null,'assets/memories/moment-20.jpg','Un recuerdo de nuestras manos; tú puedes elegir otra foto para imprimir'],
+        [16,'assets/club-sandwich.png','assets/memories/moment-19.jpg','Una foto de Dulce Ruth; nuestra cita será para el club sándwich'],
+        [17,'assets/carta-navidad.png','assets/keepsakes/love-duck.png','El dibujo de corazones que guardamos']
       ];
       let changed=false;
-      for(const [index,photo,caption] of photoUpgrades){
-        if(state.days[index]?.photo==='assets/carta-navidad.png'){state.days[index].photo=photo;state.days[index].caption=caption;changed=true}
+      for(const [index,oldPhoto,photo,caption] of photoUpgrades){
+        if(state.days[index]&&(oldPhoto===null?!state.days[index].photo:state.days[index].photo===oldPhoto)){state.days[index].photo=photo;state.days[index].caption=caption;changed=true}
+      }
+      const collageDay=state.days[1],defaultCollage=defaults[1];
+      if(state.collageVersion!==2&&collageDay?.collage&&Array.isArray(collageDay.collageImages)){
+        for(const photo of defaultCollage.collageImages){if(!collageDay.collageImages.includes(photo)){collageDay.collageImages.push(photo);changed=true}}
+        if(!collageDay.collageVideo){collageDay.collageVideo=defaultCollage.collageVideo;changed=true}
+        state.collageVersion=2;changed=true;
       }
       if(changed)try{localStorage.setItem(storageKey,JSON.stringify(state))}catch{}
     }
@@ -472,6 +512,11 @@
     keepsakeButtons.forEach((button,index)=>button.addEventListener('click',()=>openPhotoAt(index,keepsakePhotos,button)));
     function appendMemoryGallery(content,d){
       const gallery=document.createElement('div');gallery.className='memory-gallery';gallery.setAttribute('aria-label','Nuestros recuerdos en fotos');
+      if(d.collageVideo){
+        const wrap=document.createElement('div');wrap.className='memory-video-tile';
+        const video=document.createElement('video');video.src=d.collageVideo;video.controls=true;video.playsInline=true;video.preload='metadata';video.poster=d.collageImages[0]||'';video.setAttribute('aria-label','Video de nuestros recuerdos');
+        const badge=document.createElement('span');badge.textContent='▶ Un recuerdo en video';wrap.append(video,badge);gallery.append(wrap);
+      }
       const focus=['35% 52%','50% 48%','48% 46%','50% 54%','50% 50%','50% 46%','48% 58%','50% 50%','50% 50%','50% 50%','48% 50%','50% 48%'];
       d.collageImages.forEach((src,index)=>{
         const tile=document.createElement('button');tile.type='button';tile.className='memory-tile';
@@ -518,12 +563,19 @@
           const data=canvas.toDataURL('image/jpeg',.7);imageCache.set(source,data);return data;
         }finally{URL.revokeObjectURL(objectUrl)}
       }
+      async function embedVideo(source){
+        if(!source||!source.startsWith('assets/'))return source;
+        const response=await fetch(source);if(!response.ok)throw new Error('video unavailable');
+        const blob=await response.blob();
+        return await new Promise((resolve,reject)=>{const reader=new FileReader();reader.onload=()=>resolve(reader.result);reader.onerror=reject;reader.readAsDataURL(blob)});
+      }
       try{
         for(const day of exportState.days){
           if(day.photo)day.photo=await embedImage(day.photo);
           if(Array.isArray(day.collageImages))for(let i=0;i<day.collageImages.length;i++)day.collageImages[i]=await embedImage(day.collageImages[i]);
+          if(day.collageVideo)day.collageVideo=await embedVideo(day.collageVideo);
         }
-        for(const img of clone.querySelectorAll('.keepsake-card img'))img.src=await embedImage(img.getAttribute('src'));
+        for(const img of clone.querySelectorAll('.keepsake-section img'))img.src=await embedImage(img.getAttribute('src'));
       }catch{toast('No pude incluir una imagen; inténtalo de nuevo');return}
       clone.querySelector('#giftOverlay').classList.add('hidden');clone.querySelector('#giftOverlay').classList.remove('memory-mode','stage-mode','is-revealed','is-unwrapping');
       clone.querySelector('#editorOverlay').classList.add('hidden');clone.querySelector('#photoLightbox').classList.add('hidden');clone.querySelector('#largePhoto').removeAttribute('src');
@@ -539,7 +591,7 @@
       const d=state.days[selectedDay-1],files=[...e.target.files];
       if(!d.collage||!files.length)return;
       d.collageImages=d.collageImages||[];
-      if(d.collageImages.length+files.length>16){toast('El collage admite hasta 16 fotos');e.target.value='';return}
+      if(d.collageImages.length+files.length>64){toast('El collage admite hasta 64 fotos');e.target.value='';return}
       try{
         for(const file of files){
           if(file.size>12*1024*1024)throw new Error('large');
