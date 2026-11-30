@@ -101,6 +101,13 @@
     @media(max-width:620px){.gift-visual:before{font-size:17px}.gift-visual:after{font-size:19px}.gift-bow:before,.gift-bow:after{width:24px;height:18px;border-width:5px}.gift-bow:before{right:27px}.gift-bow:after{left:27px}.overlay.memory-mode{padding:5px}.overlay.memory-mode .modal{max-height:96dvh;padding:18px 12px 25px}.memory-gallery{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:125px;gap:7px}.memory-tile:nth-child(n){grid-column:span 1}.memory-tile:nth-child(1),.memory-tile:nth-child(4),.memory-tile:nth-child(8),.memory-tile:nth-child(12){grid-column:span 2}.memory-songs a{width:100%;justify-content:center}.photo-lightbox{grid-template-columns:40px minmax(0,1fr) 40px;padding:8px}.photo-lightbox img{border-width:4px}.photo-arrow{width:36px;height:36px;font-size:2rem}.photo-close{top:11px;right:11px}}
     @media(prefers-reduced-motion:reduce){.gift-bow,.gift-visual:before,.gift-visual:after,.gift-door:hover .tazo,.firework-ring,.modal-icon{animation:none!important}.memory-tile,.memory-tile img{transition:none}}
     .collage-editor{margin:21px 0;padding:16px;border:1px solid #d8a86d;border-radius:17px;background:#fff0dc}.collage-editor h3{margin:0 0 5px;color:#71344b}.collage-editor p{font-size:.84rem;color:#78584c;margin:0 0 13px}.collage-editor-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}.collage-editor-grid button{position:relative;padding:0;border:3px solid #fff7e9;border-radius:8px;overflow:hidden;height:85px;background:#d8839c;cursor:pointer}.collage-editor-grid img{width:100%;height:100%;object-fit:cover}.collage-editor-grid button span{position:absolute;right:4px;top:4px;background:#772844;color:#fff;border-radius:50%;width:22px;height:22px;display:grid;place-items:center;font-weight:800}.collage-editor-grid button:focus-visible{outline:3px solid #f2ab53}
+    /* Un muro de recuerdos entre la portada y las sorpresas */
+    .keepsake-section{position:relative;isolation:isolate;overflow:hidden;padding:72px 0 88px;color:#fff7e9;background:radial-gradient(circle at 13% 18%,#e7558d88,transparent 32%),radial-gradient(circle at 83% 80%,#36b9b788,transparent 36%),linear-gradient(145deg,#561c55,#123f4b 62%,#0e2e3e)}
+    .keepsake-section:before,.keepsake-section:after{content:'✦';position:absolute;z-index:-1;color:#ffe0a0;text-shadow:0 0 34px #ffb65f;font-size:clamp(5rem,13vw,12rem);opacity:.38;animation:twinkle 3s ease-in-out infinite alternate}.keepsake-section:before{left:-2%;top:0}.keepsake-section:after{right:1%;bottom:-9%;animation-delay:-1.5s}
+    .keepsake-head{text-align:center;margin:0 auto 34px;max-width:750px}.keepsake-head .eyebrow{color:#ffdf9b}.keepsake-head h2{font-family:'Playfair Display',Georgia,serif;font-size:clamp(2.2rem,4.5vw,4.2rem);line-height:1.08;font-weight:400;margin:12px 0}.keepsake-head p{color:#ffe8de;margin:0;font-size:.98rem}
+    .keepsake-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));grid-auto-rows:220px;gap:18px;padding:16px 14px 20px}.keepsake-card{--angle:-2deg;--rise:0px;--frame:#fff2dc;grid-column:span 3;position:relative;display:block;box-sizing:border-box;min-width:0;height:100%;padding:9px 9px 33px;border:0;border-radius:5px;background:var(--frame);box-shadow:0 15px 23px #07182788,0 0 0 2px #ffd99566;cursor:zoom-in;transform:rotate(var(--angle)) translateY(var(--rise));animation:keepsakeFloat 5s ease-in-out infinite alternate;animation-delay:var(--delay,0s);transition:box-shadow .3s,filter .3s}.keepsake-card:nth-child(2){--angle:2deg;--rise:8px;--frame:#ffe5d5;--delay:-1.2s}.keepsake-card:nth-child(3){--angle:-1deg;--rise:-8px;--frame:#fff0bc;--delay:-2s}.keepsake-card:nth-child(4){--angle:2.2deg;--rise:5px;--frame:#e8fff1;--delay:-.8s}.keepsake-card:nth-child(5){--angle:-2.4deg;--rise:-4px;--frame:#f7e6ff;--delay:-3s}.keepsake-card:nth-child(6){grid-column:span 6;--angle:1deg;--rise:6px;--frame:#dce9ff;--delay:-1.8s}.keepsake-card:nth-child(7){--angle:-1.8deg;--rise:-5px;--frame:#ffe7ec;--delay:-2.6s}.keepsake-card img{display:block;width:100%;height:100%;object-fit:cover;object-position:center;background:#f7d7d7;border-radius:2px}.keepsake-card:nth-child(1) img,.keepsake-card:nth-child(5) img{object-fit:contain;background:#d7b1c3}.keepsake-card:nth-child(6) img{object-position:center 45%}.keepsake-card:after{content:'♥';position:absolute;right:10px;bottom:4px;color:#b94266;font-size:1.15rem}.keepsake-card:hover,.keepsake-card:focus-visible{z-index:2;animation-play-state:paused;filter:brightness(1.07);box-shadow:0 24px 35px #071827bb,0 0 25px #ffe499bb;outline:3px solid #ffe49c;outline-offset:4px}.keepsake-card:active{filter:brightness(.96)}@keyframes keepsakeFloat{to{transform:rotate(calc(0deg - var(--angle))) translateY(calc(var(--rise) - 8px))}}
+    @media(max-width:800px){.keepsake-grid{grid-auto-rows:180px;gap:12px}.keepsake-card{padding:7px 7px 25px}}@media(max-width:620px){.keepsake-section{padding:53px 0 60px}.keepsake-grid{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:150px;gap:13px;padding:14px 8px 17px}.keepsake-card:nth-child(n){grid-column:span 1}.keepsake-card:nth-child(7){grid-column:span 2}.keepsake-card:nth-child(6) img{object-position:center}}
+    @media(prefers-reduced-motion:reduce){.keepsake-card,.keepsake-section:before,.keepsake-section:after{animation:none!important}}
   </style>
 </head>
 <body>
@@ -111,6 +118,15 @@
     <div class="landscape" aria-hidden="true"><div class="hill back"></div><div class="pine one"></div><div class="pine two"></div><div class="pine three"></div><div class="pine four"></div><div class="house"><span class="window left"></span><span class="window right"></span></div><div class="hill"></div><div class="hill front"></div></div>
   </section>
   <section class="intro"><div class="wrap"><div class="eyebrow">Para ti, mi vida Harumy</div><h2>Mi vida, cada sobre es otra forma de decirte que te amo.</h2><p>Todo está hecho con cariño, de tu esposhito para ti.</p><div class="ribbon">✦ ✦ ✦</div></div></section>
+  <section class="keepsake-section" id="recuerdos" aria-labelledby="keepsakeTitle"><div class="wrap"><div class="keepsake-head"><div class="eyebrow">Nuestro pequeño museo</div><h2 id="keepsakeTitle">Pedacitos de nuestra historia</h2><p>Fotos, dibujos y momentos para mirar de cerca. Toca cualquier recuerdo para abrirlo.</p></div><div class="keepsake-grid" aria-label="Siete recuerdos especiales">
+    <button class="keepsake-card" type="button" aria-label="Abrir recuerdo 1 de 7"><img src="assets/keepsakes/christmas-childhood.png" alt="Niña pequeña junto a un árbol de Navidad" loading="lazy"></button>
+    <button class="keepsake-card" type="button" aria-label="Abrir recuerdo 2 de 7"><img src="assets/keepsakes/winter-childhood.png" alt="Niña con gorro sentada" loading="lazy"></button>
+    <button class="keepsake-card" type="button" aria-label="Abrir recuerdo 3 de 7"><img src="assets/keepsakes/love-duck.png" alt="Dibujo de un pato blanco rodeado de corazones" loading="lazy"></button>
+    <button class="keepsake-card" type="button" aria-label="Abrir recuerdo 4 de 7"><img src="assets/keepsakes/childhood-hug.png" alt="Fotografía antigua de dos niños abrazados" loading="lazy"></button>
+    <button class="keepsake-card" type="button" aria-label="Abrir recuerdo 5 de 7"><img src="assets/keepsakes/small-memory.png" alt="Pequeña fotografía junto a un zapato" loading="lazy"></button>
+    <button class="keepsake-card" type="button" aria-label="Abrir recuerdo 6 de 7"><img src="assets/keepsakes/roblox-memory.png" alt="Captura de dos avatares en Roblox" loading="lazy"></button>
+    <button class="keepsake-card" type="button" aria-label="Abrir recuerdo 7 de 7"><img src="assets/keepsakes/portrait-memory.png" alt="Retrato de una persona con mascarilla" loading="lazy"></button>
+  </div></div></section>
   <main class="calendar-section" id="calendario"><div class="wrap"><div class="calendar-head"><div><div class="eyebrow" style="color:#a53d40">Abre un sobre al día</div><h2>Tu calendario de Adviento</h2><p>Del 1 al 25 de diciembre. Cada puerta guarda algo para ti.</p></div><div class="legend" id="legend">🔒 Se abre cuando llegue su día</div></div><div class="calendar-grid" id="calendarGrid" aria-label="Calendario de 25 días"></div></div></main>
   <section class="promise"><div class="wrap promise-inner"><div><div class="eyebrow">Nuestra pequeña tradición</div><h2>Lo mejor de regalarte algo es imaginar tu cara al abrirlo.</h2><p>No se trata de gastar mucho. Se trata de encontrar motivos nuevos para decirte que me haces feliz.</p></div><div class="promise-list"><div class="promise-item"><div class="emoji">💌</div><div><b>Palabras que se quedan</b><span>Notas, cartas y razones que merecías escuchar.</span></div></div><div class="promise-item"><div class="emoji">🍓</div><div><b>Antojos elegidos por ti</b><span>Porque tu sabor favorito siempre es el correcto.</span></div></div><div class="promise-item"><div class="emoji">✨</div><div><b>Tiempo para nosotros</b><span>Pequeños planes y momentos que todavía nos esperan.</span></div></div></div></div></section>
   <footer class="footer"><div class="wrap"><strong>Para Harumy, de tu esposhito.</strong><br>Una Navidad hecha a mano, un día a la vez. ✦</div></footer>
@@ -123,7 +139,7 @@
 <div class="idea-card"><div class="idea-card-icon">🏛️</div><div><b>Día 23 · Jironear por el Centro</b><span>Caminar juntos, descubrir rincones y elegir un antojito.</span></div></div>
 <div class="idea-card"><div class="idea-card-icon">🎵</div><div><b>Collage grande de nuestras fotos y canciones</b><span>El collage abre el día 2 con 12 fotos. Las dos canciones están enlazadas; la mezcla de audio sigue pendiente.</span><a href="https://www.youtube.com/watch?v=LoQ9jaKu12I" target="_blank" rel="noopener noreferrer">Como Te Veo · Darho</a><a href="https://www.youtube.com/watch?v=4NUiK3O4SLI" target="_blank" rel="noopener noreferrer">Cuando Te Enamoras · Orquesta Candela</a></div></div>
 </div></details><hr><h3 class="subhead">Sorpresa del día <span id="selectedDayNumber">1</span></h3><p class="edit-notice" id="editorHint"></p><div class="day-picker" id="dayPicker"></div><label class="field">Título<input id="dayTitleInput"></label><label class="field">Mensaje o carta<textarea id="dayBodyInput"></textarea></label><label class="field">Pregunta para que ella elija (opcional)<input id="dayQuestionInput" placeholder="¿Qué sabor prefieres?"></label><label class="field">Foto tuya o captura del producto<input id="dayPhotoInput" type="file" accept="image/*"></label><img class="photo-preview hidden" id="dayPhotoPreview" alt="Vista previa de la foto"><button class="btn secondary hidden" id="removePhotoBtn">Quitar foto</button><div class="collage-editor hidden" id="collageEditor"><h3>Fotos del collage</h3><p>Puedes añadir fotos o quitar cualquiera de las actuales. Se guardan en este navegador hasta que descargues el calendario.</p><label class="field">Añadir fotos al collage<input id="collagePhotoInput" type="file" accept="image/*" multiple></label><div class="collage-editor-grid" id="collageEditorGrid"></div></div><div class="editor-actions"><button class="btn" id="downloadBtn">Descargar calendario para compartir</button><button class="btn secondary" id="resetBtn">Restablecer este día</button></div><small>Consejo: comprime las fotos antes de añadirlas si enviarás el archivo por WhatsApp. El calendario descargado conserva las fotos dentro del mismo HTML.</small></aside></div>
-  <div class="photo-lightbox hidden" id="photoLightbox" role="dialog" aria-modal="true" aria-label="Foto del collage">
+  <div class="photo-lightbox hidden" id="photoLightbox" role="dialog" aria-modal="true" aria-label="Recuerdo ampliado">
     <button class="photo-close" id="closePhoto" aria-label="Cerrar foto">×</button>
     <button class="photo-arrow prev" id="prevPhoto" aria-label="Foto anterior">‹</button>
     <img id="largePhoto" alt="Recuerdo ampliado">
@@ -181,8 +197,8 @@
         "icon": "💗",
         "kind": "Tarjeta de afirmaciones",
         "body": "Aquí escribirás afirmaciones que quieras decirle con tus propias palabras.",
-        "photo": "assets/carta-navidad.png",
-        "caption": "Ilustración navideña para esta carta",
+        "photo": "assets/keepsakes/christmas-childhood.png",
+        "caption": "Un recuerdo de infancia para acompañar tus palabras",
         "awaiting": true
     },
     {
@@ -318,8 +334,8 @@
         "kind": "Palabras bonitas",
         "body": "Aquí irá tu mensaje para agradecerle por amarte.",
         "awaiting": true,
-        "photo": "assets/carta-navidad.png",
-        "caption": "Ilustración navideña para esta carta"
+        "photo": "assets/keepsakes/love-duck.png",
+        "caption": "El dibujo de corazones que guardamos"
     },
     {
         "title": "Otro detalle a tu gusto",
@@ -405,6 +421,17 @@
         }
       }
     }catch{}
+    if(!embedded&&Array.isArray(state.days)){
+      const photoUpgrades=[
+        [2,'assets/keepsakes/christmas-childhood.png','Un recuerdo de infancia para acompañar tus palabras'],
+        [17,'assets/keepsakes/love-duck.png','El dibujo de corazones que guardamos']
+      ];
+      let changed=false;
+      for(const [index,photo,caption] of photoUpgrades){
+        if(state.days[index]?.photo==='assets/carta-navidad.png'){state.days[index].photo=photo;state.days[index].caption=caption;changed=true}
+      }
+      if(changed)try{localStorage.setItem(storageKey,JSON.stringify(state))}catch{}
+    }
     let preview=false,selectedDay=1,opened=0,musicOn=false,audioCtx=null,musicTimer=null;
     const $=id=>document.getElementById(id);$('editBtn').classList.toggle('hidden',!authorMode);$('previewBtn').classList.toggle('hidden',!authorMode);
     function save(){try{localStorage.setItem(storageKey,JSON.stringify(state))}catch{toast('El navegador no pudo guardar todas las fotos; descarga el calendario para conservarlas')}render()}
@@ -440,6 +467,9 @@
       $('photoLightbox').classList.add('hidden');$('largePhoto').removeAttribute('src');
       if(lastPhotoButton&&document.contains(lastPhotoButton))lastPhotoButton.focus();
     }
+    const keepsakeButtons=[...document.querySelectorAll('.keepsake-card')];
+    const keepsakePhotos=keepsakeButtons.map(button=>button.querySelector('img').getAttribute('src'));
+    keepsakeButtons.forEach((button,index)=>button.addEventListener('click',()=>openPhotoAt(index,keepsakePhotos,button)));
     function appendMemoryGallery(content,d){
       const gallery=document.createElement('div');gallery.className='memory-gallery';gallery.setAttribute('aria-label','Nuestros recuerdos en fotos');
       const focus=['35% 52%','50% 48%','48% 46%','50% 54%','50% 50%','50% 46%','48% 58%','50% 50%','50% 50%','50% 50%','48% 50%','50% 48%'];
@@ -493,6 +523,7 @@
           if(day.photo)day.photo=await embedImage(day.photo);
           if(Array.isArray(day.collageImages))for(let i=0;i<day.collageImages.length;i++)day.collageImages[i]=await embedImage(day.collageImages[i]);
         }
+        for(const img of clone.querySelectorAll('.keepsake-card img'))img.src=await embedImage(img.getAttribute('src'));
       }catch{toast('No pude incluir una imagen; inténtalo de nuevo');return}
       clone.querySelector('#giftOverlay').classList.add('hidden');clone.querySelector('#giftOverlay').classList.remove('memory-mode','stage-mode','is-revealed','is-unwrapping');
       clone.querySelector('#editorOverlay').classList.add('hidden');clone.querySelector('#photoLightbox').classList.add('hidden');clone.querySelector('#largePhoto').removeAttribute('src');
