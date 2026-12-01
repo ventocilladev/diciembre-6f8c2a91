@@ -68,13 +68,6 @@ def build() -> None:
 
     pdf.setFillColor(colors.HexColor("#fffdf9"))
     pdf.rect(0, 0, page_w, page_h, fill=1, stroke=0)
-    pdf.setFillColor(colors.HexColor("#694650"))
-    pdf.setFont("Helvetica-Bold", 15)
-    pdf.drawCentredString(page_w / 2, page_h - 19 * MM, "NUESTROS RECUERDOS")
-    pdf.setFont("Helvetica", 9)
-    pdf.setFillColor(colors.HexColor("#94777b"))
-    pdf.drawCentredString(page_w / 2, page_h - 25 * MM, "Dos tiras para guardar juntitos")
-
     strip_w, strip_h = 62 * MM, 220 * MM
     gap = 20 * MM
     left_x = (page_w - (strip_w * 2 + gap)) / 2
@@ -98,21 +91,15 @@ def build() -> None:
             frame_y = strip_y + strip_h - 9 * MM - frame_h - index * (frame_h + frame_gap)
             pdf.drawImage(make_frame(ROOT / relative, focus), frame_x, frame_y, frame_w, frame_h, mask="auto")
 
-        footer_y = strip_y + 11 * MM
+        footer_y = strip_y + 10 * MM
         pdf.setStrokeColor(colors.HexColor("#d7c8c7"))
         pdf.line(x + 11 * MM, footer_y + 10 * MM, x + 51 * MM, footer_y + 10 * MM)
-        pdf.setFillColor(colors.HexColor("#bf6a7c"))
-        draw_heart(pdf, x + strip_w / 2, footer_y + 6.7 * MM, 2.8 * MM)
+        pdf.setFillColor(colors.HexColor("#d71936"))
+        draw_heart(pdf, x + strip_w / 2 - 18 * MM, footer_y, 3 * MM)
+        draw_heart(pdf, x + strip_w / 2 + 18 * MM, footer_y, 3 * MM)
         pdf.setFillColor(colors.HexColor("#60484e"))
-        pdf.setFont("Helvetica-Bold", 9)
-        pdf.drawCentredString(x + strip_w / 2, footer_y, "HARUMY + TU ESPOSHITO")
-        pdf.setFont("Helvetica", 6.5)
-        pdf.setFillColor(colors.HexColor("#a58a8d"))
-        pdf.drawCentredString(x + strip_w / 2, footer_y - 4 * MM, "NUESTROS MOMENTOS")
-
-    pdf.setFont("Helvetica", 7.5)
-    pdf.setFillColor(colors.HexColor("#9a8589"))
-    pdf.drawCentredString(page_w / 2, 19 * MM, "Imprimir en A4 al 100% de escala y recortar por la línea punteada")
+        pdf.setFont("Helvetica-Bold", 11)
+        pdf.drawCentredString(x + strip_w / 2, footer_y - 1 * MM, "05/03/25")
     pdf.save()
     print(OUT)
 
